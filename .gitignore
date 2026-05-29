@@ -56,3 +56,10 @@ mlruns/
 
 .link-cache.json
 .claude/
+
+*.pt
+*.pth
+*.safetensors
+
+# Compiled binaries
+my-exercises/hello-world/hello
